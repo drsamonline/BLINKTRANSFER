@@ -4,6 +4,12 @@
 
 # BlinkTransfer
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="BLINKTRANSFER — Offline file transfer over animated QR codes — no internet, no Bluetooth, no cables." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
