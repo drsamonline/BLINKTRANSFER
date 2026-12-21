@@ -1,0 +1,89 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/assets/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/assets/support-portrait.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/assets/upi-qr.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/icon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/play/icon-192.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/play/icon-512.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/shot.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "public/icon-192.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "public/icon-512.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "src/icon-192.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    }
+  ]
+}
