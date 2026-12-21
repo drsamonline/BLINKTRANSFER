@@ -177,3 +177,10 @@ Built by **Dr Sohil Momin** ([@drsamonline](https://github.com/drsamonline)).
 
 QR rendering by [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator)
 (MIT); QR decoding by [jsQR](https://github.com/cozmo/jsQR) (Apache-2.0).
+
+## Tests
+
+```
+node test-node.js
+0 passed, 0 failed
+```
