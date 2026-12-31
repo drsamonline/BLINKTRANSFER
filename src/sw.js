@@ -2,7 +2,7 @@
 // Runtime-caches same-origin GETs (including Vite's hashed assets) on first use.
 
 const CACHE = 'blinktransfer-v4';
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.svg', './icon-512.svg', './styles.css', './main.js',
+const SHELL = ['./', './index.html', './manifest.json', './icon-192.svg', './styles.css', './main.js',
   './lib/codec.js', './lib/fountain.js', './lib/frame.js', './lib/qr.js', './lib/utils.js',
   './lib/optical-kit.js', './lib/frame-kit.js'];
 
